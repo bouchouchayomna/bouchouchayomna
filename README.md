@@ -1,43 +1,84 @@
+ Yomna Bouchoucha
+Software Developer | Artificial Intelligence | Intelligent Automation
 
-# Hi, I'm Yomna Bouchoucha 👋
+Business Information Systems graduate from **ESPRIT School of Business**, passionate about developing intelligent software solutions that bridge the gap between technology, data, and business.
 
-### Software Developer | AI & Machine Learning Enthusiast | Business Information Systems Graduate
-
-I'm a Business Information Systems graduate passionate about building intelligent solutions that connect technology, data, and business.
-
-- 🎓 Business Information Systems — ESPRIT School of Business
-- 🤖 Interested in Artificial Intelligence and Machine Learning
-- 💻 Interested in Full-Stack Development and Data Engineering
-- 📊 Exploring Business Intelligence and Financial Technology
-- 🚀 Building practical, technology-driven projects
-
-### 🛠️ Technical Skills
-
-**Programming:** Python, Java, JavaScript, SQL
-
-**Web Development:** React, Node.js, HTML, CSS, Tailwind CSS
-
-**AI & Data:** Machine Learning, Data Analysis, RPA, NLP
-
-**Tools:** Git, GitHub, Docker, PostgreSQL, Spring Boot
-
-### 🚀 Featured Projects
-
-- **Attijari Watcher:** Intelligent RPA solution for banking competitive intelligence.
-- **Machine Learning Projects:** Exploring predictive models and data analysis.
-- **Web Development Projects:** Building responsive and user-focused applications.
-
-### 📜 Certifications
-
-- Microsoft Machine Learning
-- ISTQB Foundation Level 4.0
-- Ridge & Lasso Regression
-- Soliya — Intercultural Communication
-
-### 📫 Connect With Me
-
-- LinkedIn: https://www.linkedin.com/in/yomna-bouchoucha-542a292b2/
-- GitHub: https://github.com/bouchouchayomna
+My interests lie in Artificial Intelligence, Machine Learning, Software Engineering, and Business Intelligence, with a focus on building practical solutions that address real-world challenges.
 
 ---
-*Always learning. Always building. Always improving.*
+
+## About Me
+
+- 🎓 Bachelor's Degree in Business Computing — Business Information Systems
+- 💻 Software Developer with experience in web development and automation
+- 🤖 Interested in AI, Machine Learning, and intelligent systems
+- 📊 Interested in Business Intelligence, Data Analytics, and FinTech
+- 🌍 Experienced in technology-driven and banking environments
+- 🚀 Continuously developing my technical and problem-solving skills
+
+## Professional Experience
+
+**Software Developer — Attijari Bank Tunisia**  
+*February 2026 – July 2026*
+
+- Designed and developed Attijari Watcher, an intelligent RPA solution for banking competitive intelligence.
+- Automated report processing, PDF generation, and email distribution.
+- Developed application components and integrated workflow automation.
+- Implemented authentication, role-based access control, and activity logging.
+
+**IT Specialist — Saturnino Group**  
+*2026*
+
+- Contribute to IT operations and technical support.
+- Support information management and digital workflows.
+- Assist with technology-related administrative and operational processes.
+
+## Technical Skills
+
+| Category | Technologies |
+|---|---|
+| Programming | Python, Java, JavaScript, SQL |
+| Frontend | React, HTML, CSS, Tailwind CSS |
+| Backend | Spring Boot, Node.js, REST APIs |
+| Databases | PostgreSQL, SQL |
+| AI & Data | Machine Learning, Data Analysis, Web Scraping |
+| Automation | RPA, n8n |
+| Tools | Git, GitHub, Docker |
+| Business & Analytics | Power BI, Excel, Business Intelligence |
+
+## Featured Projects
+
+### Attijari Watcher
+**Intelligent RPA Solution for Banking Competitive Intelligence**
+
+An automation platform designed to streamline competitive intelligence workflows through automated report processing, PDF generation, and email distribution.
+
+**Technologies:** React, Spring Boot, Node.js, PostgreSQL, n8n, Docker.
+
+### Machine Learning & Data Analytics
+Exploring predictive modeling, regression techniques, data analysis, and practical applications of machine learning.
+
+## Certifications & Professional Development
+
+- **Microsoft Machine Learning** — Machine learning concepts and predictive modeling.
+- **ISTQB Foundation Level 4.0** — Software testing fundamentals.
+- **Ridge & Lasso Regression** — Predictive modeling and regression techniques.
+- **Soliya** — Intercultural communication, teamwork, and problem-solving.
+- **Honoris Online Academy** — Sustainability, data governance, and professional development.
+
+## Languages
+
+- Arabic — Native
+- French — B2
+- English — B2
+- Italian — Intermediate
+- Turkish — Intermediate
+
+## Connect With Me
+
+- **LinkedIn:** [Yomna Bouchoucha](https://www.linkedin.com/in/yomna-bouchoucha-542a292b2/)
+- **GitHub:** [@bouchouchayomna](https://github.com/bouchouchayomna)
+
+---
+
+*Building technology. Solving problems. Creating impact.*
